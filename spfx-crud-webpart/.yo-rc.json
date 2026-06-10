@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spfx-crud-webpart",
+    "environment": "spo",
+    "packageManager": "npm",
+    "skipFeatureDeployment": true,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "SpfxCrud",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.1",
+    "sdksVersions": {},
+    "version": "1.23.1",
+    "libraryName": "spfx-crud-webpart",
+    "libraryId": "ff522971-d81c-4acf-9fb6-9c79550d9394",
+    "solutionShortDescription": "spfx-crud-webpart description",
+    "isDomainIsolated": false
+  }
+}
